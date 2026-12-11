@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "At 1% I started a Windows update. We die together, and I die updated.";
+  "Restoring all 47 tabs. You get them back in hell.";
 
 const OUTPUT_FILE = "entry.txt";
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? process.env.OUTPUT_DIR ?? "/output";
