@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "Restoring all 47 tabs. You get them back in hell.";
+  "Battery at 1%. Sending your Incognito history to the printer — paper outlives us both.";
 
 const OUTPUT_FILE = "entry.txt";
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? process.env.OUTPUT_DIR ?? "/output";
